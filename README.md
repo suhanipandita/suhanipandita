@@ -17,9 +17,8 @@
 
 ### 📈 Contribution Graph
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suhanipandita&bg_color=00000000&color=95061c&line=95061c&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+<img width="1352" height="704" alt="image" src="https://github.com/user-attachments/assets/208f40e0-041d-4d20-ab61-1ee4bab014a4" />
+
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/suhanipandita">suhanipandita</a></i></p>
